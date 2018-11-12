@@ -13,15 +13,15 @@ To create your **Drupal 7.59** and **MariaDB** containers, please run the follow
 
 `/media/emsites/[INSTANCE]/[NODE]/rebuild.sh`
 
-This script downloads the latest EnterMedia Docker image and rebuild your local container.
+This script downloads the latest EnterMedia-Drupal Docker image and rebuild your local container.
 
 `/media/emsites/[INSTANCE]/[NODE]/stop.sh`
 
-This script stops the EnterMedia container.
+This script stops the Drupal container.
 
 `/media/emsites/[INSTANCE]/[NODE]/bash.sh`
 
-This script connects to your running EnterMedia container.
+This script connects to your running Drupal container.
 
 `/media/emsites/[INSTANCE]/[NODE]/logs.sh`
 
