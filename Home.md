@@ -11,13 +11,17 @@ To create your **Drupal 7.59** and **MariaDB** containers, please run the follow
 
 **# Built-in scripts**
 
-`/media/emsites/[INSTANCE]/[NODE]/stop.sh`
-
-This script stops the Drupal container.
-
 `/media/emsites/[INSTANCE]/[NODE]/bash.sh`
 
 This script connects to your running Drupal container.
+
+`/media/emsites/[INSTANCE]/[NODE]/start.sh`
+
+This script starts the Drupal container.
+
+`/media/emsites/[INSTANCE]/[NODE]/stop.sh`
+
+This script stops the Drupal container.
 
 `/media/emsites/[INSTANCE]/[NODE]/logs.sh`
 
@@ -32,4 +36,4 @@ This script downloads the latest EnterMedia-Drupal Docker image and rebuild your
 
 `/media/emsites/[INSTANCE]/[NODE]/db-dump.sh`
 
-Dump your database into an SQL file located under _/media/emsites/[INSTANCE]/services/_
+Dump your database into an SQL file located under **/media/emsites/[INSTANCE]/services/**
