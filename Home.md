@@ -2,11 +2,13 @@
 
 To create your **Drupal 7.59** and **MariaDB** containers, please run the following commands:
 
-`cd docker/scripts/`
+`git clone https://github.com/entermedia-community/entermedia-phpclient.git`
+
+`cd entermedia-phpclient/docker/scripts/`
 
 `sudo bash ./drupal-docker.sh drupal 110`
 
-`sudo bash ./mariadb-docker.sh mariadb 112`
+`sudo bash ./mariadb-docker.sh mariadb 112 my_dbname my_user my_password`
 
 
 **# Built-in scripts**
